@@ -1,0 +1,12 @@
+import * as __wonderlandengine_components from '@wonderlandengine/components';
+_registerEditor(__wonderlandengine_components);
+import * as _C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_game_manager_js from 'C:/Users/vrsc4/Documents/WonderlandEngine/FINAL/js/game-manager.js';
+_registerEditor(_C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_game_manager_js);
+import * as _C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_player_js from 'C:/Users/vrsc4/Documents/WonderlandEngine/FINAL/js/player.js';
+_registerEditor(_C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_player_js);
+import * as _C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_simple_grab_js from 'C:/Users/vrsc4/Documents/WonderlandEngine/FINAL/js/simple-grab.js';
+_registerEditor(_C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_simple_grab_js);
+import * as _C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_sword_js from 'C:/Users/vrsc4/Documents/WonderlandEngine/FINAL/js/sword.js';
+_registerEditor(_C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_sword_js);
+import * as _C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_vegetables_spawner_js from 'C:/Users/vrsc4/Documents/WonderlandEngine/FINAL/js/vegetables-spawner.js';
+_registerEditor(_C__Users_vrsc4_Documents_WonderlandEngine_FINAL_js_vegetables_spawner_js);

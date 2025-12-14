@@ -1,0 +1,11 @@
+Model Information:
+* title:	Round Star
+* source:	https://sketchfab.com/3d-models/round-star-03ac067eaa6a408a81f4bf653813327b
+* author:	KaiTheWuff (https://sketchfab.com/KaiTheWuff)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Round Star" (https://sketchfab.com/3d-models/round-star-03ac067eaa6a408a81f4bf653813327b) by KaiTheWuff (https://sketchfab.com/KaiTheWuff) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
